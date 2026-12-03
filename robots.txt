@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://resolveai-2cf.pages.dev/sitemap.xml
